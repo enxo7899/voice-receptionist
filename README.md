@@ -1,5 +1,7 @@
 # AI phone receptionist for trades businesses: books jobs, sends emergencies to safety
 
+[![Tests](https://github.com/enxo7899/voice-receptionist/actions/workflows/pages.yml/badge.svg)](https://github.com/enxo7899/voice-receptionist/actions/workflows/pages.yml) [![Live demo](https://img.shields.io/badge/live%20demo-open-b4532a)](https://enxo7899.github.io/voice-receptionist/) [![MIT](https://img.shields.io/badge/licence-MIT-lightgrey)](LICENSE)
+
 Plumbers, electricians and heating engineers miss calls while they are on a job, and every missed call is a lost booking. This receptionist answers, books the job into the diary and texts a confirmation, while the rules that must never break (gas leaks, double bookings, made-up prices, card numbers) are enforced in code, not left to the AI's judgement.
 
 **▶ Live demo: https://enxo7899.github.io/voice-receptionist/** (press "Book a boiler service", then try "Gas smell mid-booking")
